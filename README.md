@@ -1,12 +1,20 @@
 # Крошка VPN для Android
 
 <p align="center">
+  <!-- version:start --><a href="../../releases/latest"><img src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-1.3.7-1d7a4f" alt="Версия 1.3.7"></a><!-- version:end -->
+  <a href="#установка"><img src="https://img.shields.io/badge/Android-8.0%2B-1d7a4f" alt="Android 8.0 и новее"></a>
+  <a href="https://t.me/kroshkavpn"><img src="https://img.shields.io/badge/Telegram-%40kroshkavpn-1d7a4f" alt="Telegram-канал @kroshkavpn"></a>
+</p>
+
+<p align="center">
   <img src="docs/img/banner.jpg" alt="Крошка VPN" width="720">
 </p>
 
 VPN, который включается одной кнопкой. Первые 3 дня бесплатно, без регистрации.
 
 **[Скачать последнюю версию](../../releases/latest)** · Android 8.0 и новее
+
+<!-- av:start --><a href="https://www.virustotal.com/gui/file/6e27b3184825455c915d7fa08b0ab792d6cd121685d67b1cf45cc999faccaca9"><img src="docs/img/antivirus-check.png" alt="Проверено антивирусами. Угроз не найдено. Открыть отчёт" width="336"></a><!-- av:end -->
 
 ## Что умеет
 
@@ -24,15 +32,22 @@ VPN, который включается одной кнопкой. Первые
 
 Чтобы продлить VPN после пробного периода, привяжите Telegram: «Настройки» → «Привязать Telegram».
 
-## Как проверить файл
+## Безопасность файла
 
-Скачивайте приложение только отсюда. В описании каждого релиза есть контрольная сумма SHA-256. В Windows её можно посчитать так:
+Последнюю версию проверили десятки антивирусов. Нажмите на плашку «Проверено антивирусами» вверху, чтобы открыть отчёт. Скачивайте приложение только с этой страницы.
+
+<details>
+<summary>Для специалистов: сверить контрольную сумму</summary>
+
+SHA-256 указан в описании каждого релиза. В Windows его можно посчитать так:
 
 ```
 certutil -hashfile kroshka-client.apk SHA256
 ```
 
 Если сумма не совпала, не устанавливайте файл и напишите в поддержку.
+
+</details>
 
 ## Помощь
 
