@@ -52,5 +52,5 @@ certutil -hashfile kroshka-client.apk SHA256
 ## Помощь
 
 - Поддержка: [@kroshkavpn_support_bot](https://t.me/kroshkavpn_support_bot)
-- Подписка и оплата: [@kroshkavpn_bot](https://t.me/kroshkavpn_bot)
+- Подписка и оплата: [@kroshkavpn_bot](https://t.me/kroshkavpn_bot?start=github)
 - Новости: [@kroshkavpn](https://t.me/kroshkavpn)
